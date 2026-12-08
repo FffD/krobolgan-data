@@ -3,9 +3,9 @@
  "name": "Carrots",
  "category": "Fruits & Vegetables",
  "sku": "100204793",
- "product_name": "Grön Balance gulrætur",
- "unit": "KG",
- "charged_by_weight": false,
+ "product_name": null,
+ "unit": null,
+ "charged_by_weight": null,
  "observations": [
   {
    "date": "2026-08-23",
@@ -951,6 +951,15 @@
    "on_sale": false,
    "unit_price": 799.0,
    "temporary_shortage": false
+  },
+  {
+   "date": "2026-12-08",
+   "status": "missing",
+   "shelf_price": null,
+   "effective_price": null,
+   "on_sale": null,
+   "unit_price": null,
+   "temporary_shortage": null
   }
  ]
 }
