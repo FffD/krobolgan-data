@@ -1014,6 +1014,15 @@
    "on_sale": false,
    "unit_price": 1500.0,
    "temporary_shortage": false
+  },
+  {
+   "date": "2026-12-16",
+   "status": "ok",
+   "shelf_price": 1559,
+   "effective_price": 1559,
+   "on_sale": false,
+   "unit_price": 1559.0,
+   "temporary_shortage": false
   }
  ]
 }
