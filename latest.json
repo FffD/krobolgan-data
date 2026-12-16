@@ -1,6 +1,6 @@
 {
  "observed_date": "2026-12-16",
- "generated_at": "2026-12-16T02:19:10+00:00",
+ "generated_at": "2026-12-16T17:13:41+00:00",
  "items": [
   {
    "item_id": 1,
@@ -201,10 +201,10 @@
    "sku": "02400069",
    "product_name": "MS smjör 500gr",
    "status": "ok",
-   "shelf_price": 849,
-   "effective_price": 849,
+   "shelf_price": 859,
+   "effective_price": 859,
    "on_sale": false,
-   "unit_price": 1.7,
+   "unit_price": 1.72,
    "unit": "KG",
    "pack_size": 500.0,
    "charged_by_weight": false,
