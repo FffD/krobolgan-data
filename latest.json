@@ -1,6 +1,6 @@
 {
- "observed_date": "2026-12-20",
- "generated_at": "2026-12-20T12:14:57+00:00",
+ "observed_date": "2026-12-21",
+ "generated_at": "2026-12-21T15:19:21+00:00",
  "items": [
   {
    "item_id": 1,
@@ -857,8 +857,8 @@
    "sku": "100253498",
    "product_name": "sítrónur",
    "status": "ok",
-   "shelf_price": 87,
-   "effective_price": 87,
+   "shelf_price": 88,
+   "effective_price": 88,
    "on_sale": false,
    "unit_price": 0.53,
    "unit": "KG",
@@ -1584,7 +1584,7 @@
    "unit": "LTR",
    "pack_size": 750.0,
    "charged_by_weight": false,
-   "temporary_shortage": false
+   "temporary_shortage": true
   },
   {
    "item_id": 100,
