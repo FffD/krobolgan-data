@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T15:19:21+00:00",
+ "generated_at": "2026-12-22T13:59:30+00:00",
  "source": "Kronan Public API (api.kronan.is)",
  "currency": "ISK",
  "first_date": "2026-08-23",
- "last_date": "2026-12-21",
- "observation_days": 118,
+ "last_date": "2026-12-22",
+ "observation_days": 119,
  "item_count": 100,
- "observation_count": 11800,
+ "observation_count": 11900,
  "files": {
   "basket": "basket.json",
   "latest": "latest.json",

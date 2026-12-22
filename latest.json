@@ -1,6 +1,6 @@
 {
- "observed_date": "2026-12-21",
- "generated_at": "2026-12-21T15:19:21+00:00",
+ "observed_date": "2026-12-22",
+ "generated_at": "2026-12-22T13:59:30+00:00",
  "items": [
   {
    "item_id": 1,
@@ -105,10 +105,10 @@
    "sku": "100247204",
    "product_name": "MS rjómaostur hreinn",
    "status": "ok",
-   "shelf_price": 710,
-   "effective_price": 710,
+   "shelf_price": 720,
+   "effective_price": 720,
    "on_sale": false,
-   "unit_price": 3.55,
+   "unit_price": 3.6,
    "unit": "KG",
    "pack_size": 200.0,
    "charged_by_weight": false,
@@ -336,7 +336,7 @@
    "unit": "KG",
    "pack_size": 0.5498,
    "charged_by_weight": true,
-   "temporary_shortage": false
+   "temporary_shortage": true
   },
   {
    "item_id": 22,
@@ -826,9 +826,9 @@
    "product_name": "Græn vínber",
    "status": "ok",
    "shelf_price": 1299,
-   "effective_price": 649,
-   "on_sale": true,
-   "unit_price": 649.0,
+   "effective_price": 1299,
+   "on_sale": false,
+   "unit_price": 1299.0,
    "unit": "KG",
    "pack_size": 1.0,
    "charged_by_weight": false,
@@ -1113,10 +1113,10 @@
    "sku": "100253542",
    "product_name": "rauðkál",
    "status": "ok",
-   "shelf_price": 589,
-   "effective_price": 589,
+   "shelf_price": 498,
+   "effective_price": 498,
    "on_sale": false,
-   "unit_price": 0.37,
+   "unit_price": 0.31,
    "unit": "KG",
    "pack_size": 1600.0,
    "charged_by_weight": false,
@@ -1408,7 +1408,7 @@
    "unit": "STK",
    "pack_size": 10.0,
    "charged_by_weight": false,
-   "temporary_shortage": false
+   "temporary_shortage": true
   },
   {
    "item_id": 89,
@@ -1584,7 +1584,7 @@
    "unit": "LTR",
    "pack_size": 750.0,
    "charged_by_weight": false,
-   "temporary_shortage": true
+   "temporary_shortage": false
   },
   {
    "item_id": 100,
